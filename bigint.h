@@ -15,8 +15,8 @@ class BigInt {
         BigInt(std::string_view s);
         BigInt operator+(const BigInt&) const;
         BigInt operator-(const BigInt&) const;
-        BigInt operator*(const BigInt&) const;
-        BigInt operator/(const BigInt&) const;
+        // BigInt operator*(const BigInt&) const;
+        // BigInt operator/(const BigInt&) const;
 
         bool operator==(const BigInt&) const;
         bool operator!=(const BigInt&) const;
